@@ -60,17 +60,20 @@ Rank the objectives in order of decreasing value of importance and the list is
 5. Weight
 
 Based on the information gathered through interaction with client , initial survey and completing phase 1.1 the problem definition is formulated as follows
--|-
 
 
 
+Problem definition version 1.1
+##Design a gaming machine which should be safe ,Affordable , easy to use and rugged. 
 
 
 
 1.3 Identify constraints 
-1.  cost of machine should not exceed
-2.  size of machine should not exceed 1.5 Kg
+1.  cost of machine should not exceed 3500/-
+2.  weight of machine should not exceed 1.5 Kg
 3. Non-toxic materials to be used
+
+revised problem definition : 
 
 
 1.3 Establish functions
