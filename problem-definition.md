@@ -1,3 +1,6 @@
+![](https://pbs.twimg.com/media/CEvKZ8CUsAAj3Ll.jpg)
+
+# PROBLEM DEFINITION
 1. Designers: meghana,shivani
 2. Clients: sagar, sachin
 3. Users: students
@@ -6,16 +9,16 @@ Questions such as|This question helps the designer to
 -|-
 1.Will the machine be used for learning or entertainment|
 2.what features are expected?|
-3.How much can it cost?|client's objectives
+3.How much can it cost?|Client's objectives
 4.What age group of people are suppose to use?|
 1.What should be the size of the machine?|
-2.What should be the maximum weight of the machine?| constraints
+2.What should be the maximum weight of the machine?| Constraints
 3.What kind of materials are to be used?|
 1.What kind of entertainment or learning is expected?|
-2.what is the expected life span of the battery| establish functions
+2.what is the expected life span of the battery| Establish functions
 3.should the machine be wireless?|
 
-Obtain the information through basic survey and customer interaction and arrive at requirements
+### Obtain the information through basic survey and customer interaction and arrive at requirements
 
 Observation and from Lit.survey|requirements
 -|-
@@ -26,7 +29,7 @@ Observation and from Lit.survey|requirements
 5. durability| rugged
 
 
-1.1 Identify client's objectives
+### 1.1 Identify client's objectives
 
 prepare a list of design objectives
 
@@ -38,10 +41,10 @@ prepare a list of design objectives
 04.| Machine  should be easy to use
 
 
-1.2 Prioritize the identified design objectives
+### 1.2 Prioritize the identified design objectives
 
 
-Pair-Wise Comparison Chart (PCC)
+## Pair-Wise Comparison Chart (PCC)
 
 Objectives|safety|affordable|weight|easy to use|score
 -|-|-|-|-|-
@@ -52,35 +55,43 @@ easy to use|0|0|1|***|1
 rugged|0|0|1|0|1
 
 
-Rank the objectives in order of decreasing value of importance and the list is
+## Rank the objectives in order of decreasing value of importance and the list is
 1. Safety
 2. Affordable
 3. Easy to use
 4. Rugged
 5. Weight
 
-Based on the information gathered through interaction with client , initial survey and completing phase 1.1 the problem definition is formulated as follows
+### Based on the information gathered through interaction with client , initial survey and completing phase 1.1 the problem definition is formulated as follows
 
 
 
-Problem definition version 1.1
-##Design a gaming machine which should be safe ,Affordable , easy to use and rugged. 
+### Problem definition version 1.1
+## Design a gaming machine which should be safe ,Affordable , easy to use and rugged. 
 
 
 
-1.3 Identify constraints 
+### 1.3 Identify constraints 
 1.  cost of machine should not exceed 3500/-
 2.  weight of machine should not exceed 1.5 Kg
-3. Non-toxic materials to be used
+3. Non-toxic materials must be used to manufacture
 
-revised problem definition : 
+### revised problem definition :
 
 
-1.3 Establish functions
+## Design a gaming machine which should be safe ,Affordable , easy to use and rugged. 
+## It should not cost more than rs.3500 , it should be manufactured with non-toxic materials and weight of the machine  should not exceed more than 1.5Kg . 
+
+
+### 1.3 Establish functions
 1. Wireless connectivity
 2. Life span of battery used
 3. Entertainment 
 
--|-
+### Problem definition version 1.3 
+
+
+## Design a gaming machine which should be safe ,Affordable , easy to use and rugged. 
+## It should not cost more than rs.3500 , it should be manufactured with non-toxic materials and weight of the machine should not exceed more than 1.5 Kg. The lifespan of battery must be good , machine should have wireless connectivity and must be filled with entertainment.
 
 
