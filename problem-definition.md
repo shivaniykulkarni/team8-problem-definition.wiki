@@ -7,7 +7,7 @@
 
 Questions such as|This question helps the designer to 
 -|-
-1.Will the machine be used for learning or entertainment|
+1.Will the machine be used for learning / entertainment|
 2.what features are expected?|
 3.How much can it cost?|Client's objectives
 4.What age group of people are suppose to use?|
@@ -22,11 +22,11 @@ Questions such as|This question helps the designer to
 
 Observation and from Lit.survey|requirements
 -|-
-1.Based on the cost of manufacturing products used to build machine|cost of machine should not exceed 
-2.Easy to carry|weight should not exceed 1.5Kg
-3.based on safety measures| non-toxic materials are to be used
-4.based on the age group to be considered | easy to use 
-5. durability| rugged
+1.Based on the cost of manufacturing products used to build machine|Cost of machine should not exceed 
+2.Easy to carry|Weight should not exceed 1.5Kg
+3.Based on safety measures| Non-toxic materials are to be used
+4.Based on the age group to be considered | Easy to use 
+5.Durability| Rugged
 
 
 ### 1.1 Identify client's objectives
@@ -67,7 +67,7 @@ rugged|0|0|1|0|1
 
 
 ### Problem definition version 1.1
-## Design a gaming machine which should be safe ,Affordable , easy to use and rugged. 
+### Design a gaming machine which should be safe ,Affordable , easy to use and rugged. 
 
 
 
@@ -79,8 +79,8 @@ rugged|0|0|1|0|1
 ### revised problem definition :
 
 
-## Design a gaming machine which should be safe ,Affordable , easy to use and rugged. 
-## It should not cost more than rs.3500 , it should be manufactured with non-toxic materials and weight of the machine  should not exceed more than 1.5Kg . 
+### Design a gaming machine which should be safe ,Affordable , easy to use and rugged. 
+### It should not cost more than rs.3500 , it should be manufactured with non-toxic materials and weight of the machine  should not exceed more than 1.5Kg . 
 
 
 ### 1.3 Establish functions
@@ -91,7 +91,7 @@ rugged|0|0|1|0|1
 ### Problem definition version 1.3 
 
 
-## Design a gaming machine which should be safe ,Affordable , easy to use and rugged. 
-## It should not cost more than rs.3500 , it should be manufactured with non-toxic materials and weight of the machine should not exceed more than 1.5 Kg. The lifespan of battery must be good , machine should have wireless connectivity and must be filled with entertainment.
+### Design a gaming machine which should be safe ,Affordable , easy to use and rugged.
+### It should not cost more than rs.3500 , it should be manufactured with non-toxic materials and weight of the machine should not exceed more than 1.5 Kg. The lifespan of battery must be good , machine should have wireless connectivity and must be filled with entertainment.
 
 
