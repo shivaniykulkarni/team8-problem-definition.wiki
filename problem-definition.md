@@ -5,18 +5,24 @@
 2. Clients: sagar, sachin
 3. Users: students
 
-Questions such as|This question helps the designer to 
+Questions such as|Answers | Category
 -|-
-1.Will the machine be used for learning / entertainment|
+1.Will the machine be used for learning / entertainment|entertainment| Client's objectives
 2.what features are expected?|
 3.How much can it cost?|Client's objectives
 4.What age group of people are suppose to use?|
 1.What should be the size of the machine?|
 2.What should be the maximum weight of the machine?| Constraints
 3.What kind of materials are to be used?|
-1.What kind of entertainment or learning is expected?|
-2.what is the expected life span of the battery| Establish functions
-3.should the machine be wireless?|
+4.How long the game must be played?|
+5.should it be portable?|
+
+1.Does the machine need AC/DC supply?| Establish functions
+2.The controls must be wireless|
+3.Does the machine count the number of points at the end?|
+4.Is the ball free to move ?|
+5.
+
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements
 
@@ -36,7 +42,7 @@ prepare a list of design objectives
  sl.no | Objectives 
 -|-
 01.| Machine must be affordable
-02.| Non-toxic materials must be used
+02.| 
 03.| Machine should not be heavy 
 04.| Machine  should be easy to use
 
@@ -79,19 +85,31 @@ rugged|0|0|1|0|1
 ### revised problem definition :
 
 
-### Design a gaming machine which should be safe ,Affordable , easy to use and rugged. 
-### It should not cost more than rs.3500 , it should be manufactured with non-toxic materials and weight of the machine  should not exceed more than 1.5Kg . 
+### Design a gaming machine which should be entertaining 
+.
+
+
+
+
+
+
+
+
+, easy to use and rugged. 
+### It should not cost more than rs.4000 , it should be manufactured with non-toxic materials and weight of the machine  should not exceed more than 3Kg . it should be portable , its limitation is only to one player at a time 
 
 
 ### 1.3 Establish functions
-1. Wireless connectivity
-2. Life span of battery used
-3. Entertainment 
+1. Wireless connectivity to the user
+2. Account for accurate reflexes
+3. Count number of goals
 
 ### Problem definition version 1.3 
 
 
-### Design a gaming machine which should be safe ,Affordable , easy to use and rugged.
-### It should not cost more than rs.3500 , it should be manufactured with non-toxic materials and weight of the machine should not exceed more than 1.5 Kg. The lifespan of battery must be good , machine should have wireless connectivity and must be filled with entertainment.
+### Design a gaming machine which should be entertaining , easy to use and rugged.
+### It should not cost more than Rs.4000 , weight of the machine should not exceed more than 3Kg. The controls should have wireless connectivity to the user and account for accurate reflexes and count the number of goals, it uses rack and pinon as a rotating loop, 
+
+  
 
 
